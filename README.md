@@ -19,7 +19,10 @@ Step 5: Plot the magnitude spectrum with x-label and y-label with suitable title
 Step 6: Terminate the program.
 
 ## PROGRAM: 
+<img width="727" height="496" alt="dspexp4ptog" src="https://github.com/user-attachments/assets/f3ef866d-1fb6-4d18-bcf2-b274e28378a0" />
 
 ## OUTPUT:
+<img width="697" height="620" alt="durdspexp3" src="https://github.com/user-attachments/assets/43b560e1-1822-4baa-9d6f-073e8be27e6f" />
 
 ## RESULT:
+<img width="1600" height="510" alt="durdspexp3result" src="https://github.com/user-attachments/assets/2b8c276a-2f80-423d-a14d-724054bcb74b" />
